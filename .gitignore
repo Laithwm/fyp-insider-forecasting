@@ -1,0 +1,17 @@
+# Licensed CERT dataset (16 GB) - never push
+05 Data/
+
+# Private / not code
+00 Handover Notes/
+01 Admin/
+02 Proposal/
+03 Literature/
+04 Supervisor/
+_to_delete/
+
+# Python / Jupyter clutter
+.ipynb_checkpoints/
+__pycache__/
+
+# Word/Office temp files
+~$*
